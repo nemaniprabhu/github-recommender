@@ -1,4 +1,15 @@
-# GitHub Developer Recommendation System using Social Network Analysis
+<img width="4032" height="2159" alt="image" src="https://github.com/user-attachments/assets/b944e85a-d2a0-4bbf-a355-f93dc30911d5" /># GitHub Developer Recommendation System using Social Network Analysis
+ GitHub Developer Recommendation System
+Live Demo
+🚀 Streamlit App: https://app-recommender-snrivlttkaehbb5buuyweb.streamlit.app
+
+Features
+Developer recommendation
+Community detection
+PageRank analysis
+Network visualization
+Influencer ranking
+
 
 Recommends collaborators, similar developers and repositories from GitHub data using graph algorithms
 (NetworkX), finds developer communities, ranks influencers with PageRank, and presents everything in a Streamlit dashboard.
