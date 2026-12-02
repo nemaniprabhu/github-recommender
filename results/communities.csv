@@ -1,0 +1,10 @@
+community,size,top_language,top_members,density
+0,25,Go,"dev_go_054, dev_go_099, dev_go_079",0.587
+1,24,Java,"dev_java_063, dev_java_038, dev_java_103",0.67
+2,23,Python,"dev_python_040, dev_python_045, dev_python_000",0.64
+3,22,JavaScript,"dev_javascript_076, dev_javascript_116, dev_javascript_081",0.45
+4,22,Rust,"dev_rust_007, dev_rust_002, dev_rust_102",0.511
+5,1,n/a,dev_javascript_006,0.0
+6,1,n/a,dev_javascript_066,0.0
+7,1,n/a,dev_rust_072,0.0
+8,1,n/a,dev_javascript_086,0.0

@@ -1,0 +1,4 @@
+algorithm,communities,modularity
+louvain,9,0.6417
+greedy_modularity,9,0.6417
+label_propagation,9,0.6408

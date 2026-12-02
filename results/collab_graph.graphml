@@ -1,0 +1,4412 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="repos" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d3" for="node" attr.name="location" attr.type="string"/>
+<key id="d2" for="node" attr.name="public_repos" attr.type="long"/>
+<key id="d1" for="node" attr.name="followers" attr.type="long"/>
+<key id="d0" for="node" attr.name="name" attr.type="string"/>
+<graph edgedefault="undirected"><node id="dev_python_000">
+  <data key="d0">Dev 000</data>
+  <data key="d1">79</data>
+  <data key="d2">17</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_javascript_001">
+  <data key="d0">Dev 001</data>
+  <data key="d1">74</data>
+  <data key="d2">31</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_rust_002">
+  <data key="d0">Dev 002</data>
+  <data key="d1">78</data>
+  <data key="d2">72</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_java_003">
+  <data key="d0">Dev 003</data>
+  <data key="d1">4</data>
+  <data key="d2">6</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_go_004">
+  <data key="d0">Dev 004</data>
+  <data key="d1">1</data>
+  <data key="d2">67</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_python_005">
+  <data key="d0">Dev 005</data>
+  <data key="d1">32</data>
+  <data key="d2">28</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_javascript_006">
+  <data key="d0">Dev 006</data>
+  <data key="d1">31</data>
+  <data key="d2">60</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_rust_007">
+  <data key="d0">Dev 007</data>
+  <data key="d1">140</data>
+  <data key="d2">23</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_java_008">
+  <data key="d0">Dev 008</data>
+  <data key="d1">1</data>
+  <data key="d2">22</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_009">
+  <data key="d0">Dev 009</data>
+  <data key="d1">20</data>
+  <data key="d2">14</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_python_010">
+  <data key="d0">Dev 010</data>
+  <data key="d1">0</data>
+  <data key="d2">47</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_javascript_011">
+  <data key="d0">Dev 011</data>
+  <data key="d1">21</data>
+  <data key="d2">61</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_rust_012">
+  <data key="d0">Dev 012</data>
+  <data key="d1">43</data>
+  <data key="d2">13</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_java_013">
+  <data key="d0">Dev 013</data>
+  <data key="d1">5</data>
+  <data key="d2">49</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_014">
+  <data key="d0">Dev 014</data>
+  <data key="d1">25</data>
+  <data key="d2">11</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_015">
+  <data key="d0">Dev 015</data>
+  <data key="d1">2</data>
+  <data key="d2">13</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_javascript_016">
+  <data key="d0">Dev 016</data>
+  <data key="d1">1</data>
+  <data key="d2">38</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_rust_017">
+  <data key="d0">Dev 017</data>
+  <data key="d1">4</data>
+  <data key="d2">50</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_java_018">
+  <data key="d0">Dev 018</data>
+  <data key="d1">16</data>
+  <data key="d2">37</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_go_019">
+  <data key="d0">Dev 019</data>
+  <data key="d1">6</data>
+  <data key="d2">34</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_python_020">
+  <data key="d0">Dev 020</data>
+  <data key="d1">25</data>
+  <data key="d2">37</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_javascript_021">
+  <data key="d0">Dev 021</data>
+  <data key="d1">3</data>
+  <data key="d2">44</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_rust_022">
+  <data key="d0">Dev 022</data>
+  <data key="d1">48</data>
+  <data key="d2">43</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_java_023">
+  <data key="d0">Dev 023</data>
+  <data key="d1">25</data>
+  <data key="d2">30</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_024">
+  <data key="d0">Dev 024</data>
+  <data key="d1">10</data>
+  <data key="d2">66</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_python_025">
+  <data key="d0">Dev 025</data>
+  <data key="d1">6</data>
+  <data key="d2">36</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_javascript_026">
+  <data key="d0">Dev 026</data>
+  <data key="d1">7</data>
+  <data key="d2">74</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_rust_027">
+  <data key="d0">Dev 027</data>
+  <data key="d1">1</data>
+  <data key="d2">77</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_java_028">
+  <data key="d0">Dev 028</data>
+  <data key="d1">2</data>
+  <data key="d2">31</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_029">
+  <data key="d0">Dev 029</data>
+  <data key="d1">11</data>
+  <data key="d2">9</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_030">
+  <data key="d0">Dev 030</data>
+  <data key="d1">5</data>
+  <data key="d2">23</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_javascript_031">
+  <data key="d0">Dev 031</data>
+  <data key="d1">26</data>
+  <data key="d2">51</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_rust_032">
+  <data key="d0">Dev 032</data>
+  <data key="d1">12</data>
+  <data key="d2">35</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_java_033">
+  <data key="d0">Dev 033</data>
+  <data key="d1">3</data>
+  <data key="d2">17</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_034">
+  <data key="d0">Dev 034</data>
+  <data key="d1">7</data>
+  <data key="d2">46</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_035">
+  <data key="d0">Dev 035</data>
+  <data key="d1">10</data>
+  <data key="d2">23</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_javascript_036">
+  <data key="d0">Dev 036</data>
+  <data key="d1">5</data>
+  <data key="d2">36</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_rust_037">
+  <data key="d0">Dev 037</data>
+  <data key="d1">4</data>
+  <data key="d2">16</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_java_038">
+  <data key="d0">Dev 038</data>
+  <data key="d1">15</data>
+  <data key="d2">50</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_039">
+  <data key="d0">Dev 039</data>
+  <data key="d1">4</data>
+  <data key="d2">44</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_python_040">
+  <data key="d0">Dev 040</data>
+  <data key="d1">28</data>
+  <data key="d2">49</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_javascript_041">
+  <data key="d0">Dev 041</data>
+  <data key="d1">30</data>
+  <data key="d2">33</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_rust_042">
+  <data key="d0">Dev 042</data>
+  <data key="d1">21</data>
+  <data key="d2">65</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_java_043">
+  <data key="d0">Dev 043</data>
+  <data key="d1">0</data>
+  <data key="d2">63</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_044">
+  <data key="d0">Dev 044</data>
+  <data key="d1">22</data>
+  <data key="d2">70</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_python_045">
+  <data key="d0">Dev 045</data>
+  <data key="d1">29</data>
+  <data key="d2">72</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_javascript_046">
+  <data key="d0">Dev 046</data>
+  <data key="d1">22</data>
+  <data key="d2">50</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_rust_047">
+  <data key="d0">Dev 047</data>
+  <data key="d1">4</data>
+  <data key="d2">34</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_java_048">
+  <data key="d0">Dev 048</data>
+  <data key="d1">4</data>
+  <data key="d2">5</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_049">
+  <data key="d0">Dev 049</data>
+  <data key="d1">2</data>
+  <data key="d2">31</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_050">
+  <data key="d0">Dev 050</data>
+  <data key="d1">5</data>
+  <data key="d2">10</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_javascript_051">
+  <data key="d0">Dev 051</data>
+  <data key="d1">0</data>
+  <data key="d2">45</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_rust_052">
+  <data key="d0">Dev 052</data>
+  <data key="d1">2</data>
+  <data key="d2">65</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_java_053">
+  <data key="d0">Dev 053</data>
+  <data key="d1">28</data>
+  <data key="d2">76</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_054">
+  <data key="d0">Dev 054</data>
+  <data key="d1">267</data>
+  <data key="d2">63</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_python_055">
+  <data key="d0">Dev 055</data>
+  <data key="d1">9</data>
+  <data key="d2">15</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_javascript_056">
+  <data key="d0">Dev 056</data>
+  <data key="d1">4</data>
+  <data key="d2">55</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_rust_057">
+  <data key="d0">Dev 057</data>
+  <data key="d1">6</data>
+  <data key="d2">15</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_java_058">
+  <data key="d0">Dev 058</data>
+  <data key="d1">5</data>
+  <data key="d2">46</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_go_059">
+  <data key="d0">Dev 059</data>
+  <data key="d1">1</data>
+  <data key="d2">27</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_python_060">
+  <data key="d0">Dev 060</data>
+  <data key="d1">21</data>
+  <data key="d2">57</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_javascript_061">
+  <data key="d0">Dev 061</data>
+  <data key="d1">30</data>
+  <data key="d2">34</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_rust_062">
+  <data key="d0">Dev 062</data>
+  <data key="d1">34</data>
+  <data key="d2">15</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_java_063">
+  <data key="d0">Dev 063</data>
+  <data key="d1">669</data>
+  <data key="d2">33</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_064">
+  <data key="d0">Dev 064</data>
+  <data key="d1">61</data>
+  <data key="d2">64</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_python_065">
+  <data key="d0">Dev 065</data>
+  <data key="d1">39</data>
+  <data key="d2">24</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_javascript_066">
+  <data key="d0">Dev 066</data>
+  <data key="d1">20</data>
+  <data key="d2">36</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_rust_067">
+  <data key="d0">Dev 067</data>
+  <data key="d1">9</data>
+  <data key="d2">74</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_java_068">
+  <data key="d0">Dev 068</data>
+  <data key="d1">0</data>
+  <data key="d2">40</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_069">
+  <data key="d0">Dev 069</data>
+  <data key="d1">17</data>
+  <data key="d2">72</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_070">
+  <data key="d0">Dev 070</data>
+  <data key="d1">10</data>
+  <data key="d2">9</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_javascript_071">
+  <data key="d0">Dev 071</data>
+  <data key="d1">34</data>
+  <data key="d2">70</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_rust_072">
+  <data key="d0">Dev 072</data>
+  <data key="d1">57</data>
+  <data key="d2">13</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_java_073">
+  <data key="d0">Dev 073</data>
+  <data key="d1">4</data>
+  <data key="d2">11</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_074">
+  <data key="d0">Dev 074</data>
+  <data key="d1">0</data>
+  <data key="d2">75</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_python_075">
+  <data key="d0">Dev 075</data>
+  <data key="d1">17</data>
+  <data key="d2">13</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_javascript_076">
+  <data key="d0">Dev 076</data>
+  <data key="d1">89</data>
+  <data key="d2">29</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_rust_077">
+  <data key="d0">Dev 077</data>
+  <data key="d1">14</data>
+  <data key="d2">53</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_java_078">
+  <data key="d0">Dev 078</data>
+  <data key="d1">62</data>
+  <data key="d2">43</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_go_079">
+  <data key="d0">Dev 079</data>
+  <data key="d1">13</data>
+  <data key="d2">75</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_080">
+  <data key="d0">Dev 080</data>
+  <data key="d1">28</data>
+  <data key="d2">30</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_javascript_081">
+  <data key="d0">Dev 081</data>
+  <data key="d1">4</data>
+  <data key="d2">47</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_rust_082">
+  <data key="d0">Dev 082</data>
+  <data key="d1">1</data>
+  <data key="d2">39</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_java_083">
+  <data key="d0">Dev 083</data>
+  <data key="d1">1</data>
+  <data key="d2">41</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_084">
+  <data key="d0">Dev 084</data>
+  <data key="d1">1</data>
+  <data key="d2">73</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_python_085">
+  <data key="d0">Dev 085</data>
+  <data key="d1">0</data>
+  <data key="d2">36</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_javascript_086">
+  <data key="d0">Dev 086</data>
+  <data key="d1">42</data>
+  <data key="d2">73</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_rust_087">
+  <data key="d0">Dev 087</data>
+  <data key="d1">6</data>
+  <data key="d2">80</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_java_088">
+  <data key="d0">Dev 088</data>
+  <data key="d1">5</data>
+  <data key="d2">36</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_089">
+  <data key="d0">Dev 089</data>
+  <data key="d1">17</data>
+  <data key="d2">9</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_090">
+  <data key="d0">Dev 090</data>
+  <data key="d1">2</data>
+  <data key="d2">8</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_javascript_091">
+  <data key="d0">Dev 091</data>
+  <data key="d1">51</data>
+  <data key="d2">36</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_rust_092">
+  <data key="d0">Dev 092</data>
+  <data key="d1">27</data>
+  <data key="d2">57</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_java_093">
+  <data key="d0">Dev 093</data>
+  <data key="d1">4</data>
+  <data key="d2">12</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_094">
+  <data key="d0">Dev 094</data>
+  <data key="d1">2</data>
+  <data key="d2">77</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_python_095">
+  <data key="d0">Dev 095</data>
+  <data key="d1">8</data>
+  <data key="d2">19</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_javascript_096">
+  <data key="d0">Dev 096</data>
+  <data key="d1">4</data>
+  <data key="d2">8</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_rust_097">
+  <data key="d0">Dev 097</data>
+  <data key="d1">1</data>
+  <data key="d2">34</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_java_098">
+  <data key="d0">Dev 098</data>
+  <data key="d1">7</data>
+  <data key="d2">55</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_go_099">
+  <data key="d0">Dev 099</data>
+  <data key="d1">69</data>
+  <data key="d2">23</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_python_100">
+  <data key="d0">Dev 100</data>
+  <data key="d1">19</data>
+  <data key="d2">25</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_javascript_101">
+  <data key="d0">Dev 101</data>
+  <data key="d1">136</data>
+  <data key="d2">34</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_rust_102">
+  <data key="d0">Dev 102</data>
+  <data key="d1">58</data>
+  <data key="d2">16</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_java_103">
+  <data key="d0">Dev 103</data>
+  <data key="d1">22</data>
+  <data key="d2">31</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_go_104">
+  <data key="d0">Dev 104</data>
+  <data key="d1">48</data>
+  <data key="d2">42</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_python_105">
+  <data key="d0">Dev 105</data>
+  <data key="d1">12</data>
+  <data key="d2">27</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_javascript_106">
+  <data key="d0">Dev 106</data>
+  <data key="d1">20</data>
+  <data key="d2">11</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_rust_107">
+  <data key="d0">Dev 107</data>
+  <data key="d1">5</data>
+  <data key="d2">68</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_java_108">
+  <data key="d0">Dev 108</data>
+  <data key="d1">3</data>
+  <data key="d2">17</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_go_109">
+  <data key="d0">Dev 109</data>
+  <data key="d1">63</data>
+  <data key="d2">36</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_110">
+  <data key="d0">Dev 110</data>
+  <data key="d1">1</data>
+  <data key="d2">58</data>
+  <data key="d3">SF</data>
+</node>
+<node id="dev_javascript_111">
+  <data key="d0">Dev 111</data>
+  <data key="d1">2</data>
+  <data key="d2">80</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_rust_112">
+  <data key="d0">Dev 112</data>
+  <data key="d1">4</data>
+  <data key="d2">76</data>
+  <data key="d3">Berlin</data>
+</node>
+<node id="dev_java_113">
+  <data key="d0">Dev 113</data>
+  <data key="d1">18</data>
+  <data key="d2">58</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_go_114">
+  <data key="d0">Dev 114</data>
+  <data key="d1">6</data>
+  <data key="d2">58</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_python_115">
+  <data key="d0">Dev 115</data>
+  <data key="d1">11</data>
+  <data key="d2">43</data>
+  <data key="d3">Bengaluru</data>
+</node>
+<node id="dev_javascript_116">
+  <data key="d0">Dev 116</data>
+  <data key="d1">64</data>
+  <data key="d2">42</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_rust_117">
+  <data key="d0">Dev 117</data>
+  <data key="d1">35</data>
+  <data key="d2">40</data>
+  <data key="d3">Pune</data>
+</node>
+<node id="dev_java_118">
+  <data key="d0">Dev 118</data>
+  <data key="d1">23</data>
+  <data key="d2">56</data>
+  <data key="d3">London</data>
+</node>
+<node id="dev_go_119">
+  <data key="d0">Dev 119</data>
+  <data key="d1">2</data>
+  <data key="d2">75</data>
+  <data key="d3">SF</data>
+</node>
+<edge source="dev_python_000" target="dev_python_060">
+  <data key="d4">3</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_040/python-project-18;dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_055">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_085">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_105">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_040">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_010">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_rust_027">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_050">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_045">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_015">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_035">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_065">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-3;dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_000" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_python_020">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_000" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_000" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_javascript_001" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_001" target="dev_javascript_071">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_001" target="dev_javascript_051">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_001" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_001" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_001" target="dev_javascript_016">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_013">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_008">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_038">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_058">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_003">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_022">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_002" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_037">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_012/rust-project-2;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_002" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_032">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_007">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_012/rust-project-2;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_092">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_027/rust-project-14;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_047">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_027/rust-project-14;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_017">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_027/rust-project-14</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_027/rust-project-14</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_062">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_042">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_002" target="dev_rust_077">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_053">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_033/java-project-40;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_008">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_033">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_023">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_013">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_043/java-project-12;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_038">
+  <data key="d4">4</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_043/java-project-12;dev_java_058/java-project-56;dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_043">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_033/java-project-40;dev_java_068/java-project-9</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_068">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_033/java-project-40;dev_java_068/java-project-9;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_083">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_033/java-project-40</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_088">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_003" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_103">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_058/java-project-56;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_113">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_068/java-project-8;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_058">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_058/java-project-56;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_078">
+  <data key="d4">4</data>
+  <data key="d5">dev_java_058/java-project-56;dev_java_068/java-project-8;dev_java_068/java-project-9;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_018">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_058/java-project-56;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_063">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_068/java-project-8;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_093">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_068/java-project-8;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_003" target="dev_python_045">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_108">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_003" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_099">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_034/go-project-62</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_034/go-project-62</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_024">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_034/go-project-62</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_044">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_034/go-project-62</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_014">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_049">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_064">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_039">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_059">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_004" target="dev_go_029">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_064">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_044">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_python_005" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_022">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_007" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_037">
+  <data key="d4">3</data>
+  <data key="d5">dev_rust_012/rust-project-2;dev_rust_032/rust-project-42;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_007" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_032">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_032/rust-project-42</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_032/rust-project-42</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_062">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_077">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_047">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_042">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_007" target="dev_rust_092">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_053">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_033">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_023">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_013">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_038">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_043/java-project-12;dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_088">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_008" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_103">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_063/java-project-15;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_113">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_058">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_018">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_118">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_063/java-project-15;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_048">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_043">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_008" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_019">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_029">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_044">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-25;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_014">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_039">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_024">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_009" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_009" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_075">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_010" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_015">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_100">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_020">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_070">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_050">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_095">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_055">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_085">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_105">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_040">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_045">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_025">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_030">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_python_035">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_010" target="dev_rust_057">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_javascript_011" target="dev_javascript_056">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_011" target="dev_javascript_016">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_011" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_011" target="dev_javascript_071">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_011" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_032">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_062">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_077">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_rust_012" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_047">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_rust_012" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_053">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_033">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_023">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_038">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_043/java-project-12;dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_088">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_043/java-project-49;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_013" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_103">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_113">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_058">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_108">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-49</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-49</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_028">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-49</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_093">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_078/java-project-26;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_048">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_013" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_013" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_034">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_099">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_014/go-project-7;dev_go_064/go-project-45</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_069">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_114">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_014/go-project-7;dev_go_079/go-project-29;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_024">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_014/go-project-7;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_049">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_079/go-project-29;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_064">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_074">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_039">
+  <data key="d4">4</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_064/go-project-45;dev_go_079/go-project-6;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_014" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_go_014" target="dev_java_033">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_109">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_079/go-project-29;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_044">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_079/go-project-6;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_054">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_014" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_014" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_015" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_015" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_020">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_070">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_050">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_015" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_035">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_015" target="dev_python_065">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_015" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_026">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_051">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_031/javascript-project-54;dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_041">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_076">
+  <data key="d4">3</data>
+  <data key="d5">dev_javascript_031/javascript-project-54;dev_javascript_041/javascript-project-24;dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_046">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_021">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_111">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_041/javascript-project-24;dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_101">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_056">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_081">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_041/javascript-project-64;dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_071">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_041/javascript-project-64;dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_016" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_092">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_027/rust-project-14</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_047">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_027/rust-project-14;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_107">
+  <data key="d4">3</data>
+  <data key="d5">dev_rust_027/rust-project-14;dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_102">
+  <data key="d4">3</data>
+  <data key="d5">dev_rust_037/rust-project-46;dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_112">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_037/rust-project-46</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_022">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_117">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_042">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_107/rust-project-35;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-35</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_077">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_017" target="dev_rust_027">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_108">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-34;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_053">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-34;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_068">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-34;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_028">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-34</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_023">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_018/java-project-58</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_078">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_018/java-project-58;dev_java_058/java-project-56;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_018/java-project-58</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_038">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_018/java-project-58;dev_java_058/java-project-56;dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_103">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_058/java-project-56;dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_058">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_058/java-project-56;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_048">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_018" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_029">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_044">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_119">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_069">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_019" target="dev_go_099">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_020" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_020" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_070">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_050">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_115">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_045/python-project-53;dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_045">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_020" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_035">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_020" target="dev_python_065">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_020" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_096">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_036">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_091">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_rust_032">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_076">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_026/javascript-project-48;dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_javascript_021" target="dev_javascript_101">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_002/rust-project-47</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_057">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_002/rust-project-47</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_067">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_002/rust-project-47;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_037">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_002/rust-project-47;dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_022" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_022" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_032">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_102">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_117">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_107">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_077">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_047">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_042">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_022" target="dev_rust_027">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_053">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_033">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_038">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_018/java-project-58</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_018/java-project-58</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_088">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_018/java-project-58;dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_048">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_java_023" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_034">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_099">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_014/go-project-7;dev_go_034/go-project-62;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_069">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_089">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_034/go-project-62;dev_go_059/go-project-21;dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_044">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_034/go-project-62;dev_go_059/go-project-21;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_059">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_039">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_074">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_054">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_024" target="dev_python_040">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_109">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_074/go-project-4;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_024" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_024" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_100">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_095/python-project-28;dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_030">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_040">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_095/python-project-28;dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_025" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_035">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_025" target="dev_rust_057">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_080">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_090">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_025" target="dev_python_070">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_javascript_026" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_026" target="dev_javascript_051">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_026" target="dev_javascript_041">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_026" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_026" target="dev_javascript_046">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_rust_027" target="dev_python_075">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_rust_027" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_rust_027" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_rust_027" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_rust_027" target="dev_python_050">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_rust_027" target="dev_python_045">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_rust_027" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_rust_027" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_027" target="dev_rust_077">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_027" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_027" target="dev_rust_047">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_027" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_027" target="dev_rust_042">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_027" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_108">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-34;dev_java_043/java-project-49</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_053">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-34</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_068">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-34</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_073">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-49;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-49</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_038">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_043">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_028" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_go_029" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_029" target="dev_go_044">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-25</data>
+</edge>
+<edge source="dev_go_029" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_029" target="dev_go_059">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_029" target="dev_go_039">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_python_030" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_030" target="dev_python_040">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_030" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_030" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_030" target="dev_python_035">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_030" target="dev_rust_057">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_030" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_javascript_031" target="dev_javascript_071">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_036/javascript-project-13;dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_031" target="dev_javascript_091">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_036/javascript-project-13</data>
+</edge>
+<edge source="dev_javascript_031" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_031" target="dev_javascript_061">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_031" target="dev_javascript_051">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_031" target="dev_javascript_101">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_rust_032" target="dev_javascript_096">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_032" target="dev_javascript_036">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_032" target="dev_javascript_091">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_032" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_032" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_032" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_032" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_032" target="dev_rust_037">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_032" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_032" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_032" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_032" target="dev_rust_062">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_java_033" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_java_033" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_java_033" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_java_033" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_java_033" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_053">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_038">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_043">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_058">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_073/java-project-60;dev_java_083/java-project-36</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_033" target="dev_java_083">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_083/java-project-36</data>
+</edge>
+<edge source="dev_go_034" target="dev_go_099">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_034" target="dev_go_069">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_034" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_034" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_034" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_034" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_034" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_034" target="dev_go_064">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_034" target="dev_java_048">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_060">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-3;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_035" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-3;dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_065">
+  <data key="d4">3</data>
+  <data key="d5">dev_python_070/python-project-3;dev_python_070/python-project-39;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_035" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_045">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_080">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_070">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_095">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_040">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_035" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_035" target="dev_rust_057">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_050">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_035" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_javascript_036" target="dev_javascript_056">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_016/javascript-project-63</data>
+</edge>
+<edge source="dev_javascript_036" target="dev_javascript_091">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_016/javascript-project-63;dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_036" target="dev_javascript_096">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_036" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_036" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_036" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_002/rust-project-47</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_057">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_002/rust-project-47</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_067">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_002/rust-project-47;dev_rust_032/rust-project-42</data>
+</edge>
+<edge source="dev_rust_037" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_037" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_032/rust-project-42</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_062">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_077">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_047">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_042">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_037" target="dev_rust_092">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_053">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_028/java-project-17;dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_013/java-project-61</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_078">
+  <data key="d4">5</data>
+  <data key="d5">dev_java_018/java-project-58;dev_java_028/java-project-17;dev_java_058/java-project-56;dev_java_068/java-project-8;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_088">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_018/java-project-58;dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_068">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_028/java-project-17</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_093">
+  <data key="d4">4</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_068/java-project-8;dev_java_078/java-project-26;dev_java_118/java-project-32</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_043">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_073">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_038" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_103">
+  <data key="d4">4</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_058/java-project-56;dev_java_063/java-project-15;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_113">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_063/java-project-15;dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_058">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_058/java-project-56</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_118">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_063/java-project-15;dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_048">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_063/java-project-15;dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_038" target="dev_python_045">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_038" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_038" target="dev_java_108">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_118/java-project-32</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_049">
+  <data key="d4">4</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_059/go-project-21;dev_go_079/go-project-6;dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_064">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_074">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_044">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_079/go-project-6;dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_099">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_064/go-project-45</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_059">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_054">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_039" target="dev_python_040">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_039" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_039" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_python_040" target="dev_go_044">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_040" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_040" target="dev_go_099">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_040" target="dev_go_059">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_040" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_040" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_040" target="dev_go_054">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_055">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_085">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_105">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_045">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_080">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_070">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_065">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_115/python-project-22</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_095">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_100">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_095/python-project-28;dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_040" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_040" target="dev_rust_057">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_090">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_105/python-project-33;dev_python_115/python-project-22</data>
+</edge>
+<edge source="dev_python_040" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_115/python-project-22</data>
+</edge>
+<edge source="dev_javascript_041" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_041" target="dev_javascript_051">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_041" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_041" target="dev_javascript_046">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_rust_042" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_rust_042" target="dev_java_053">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_rust_042" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_rust_042" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_rust_042" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_rust_042" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_047">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_092/rust-project-51;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_062">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_077">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_092/rust-project-51;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_092">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_052">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-35</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_042" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_068">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_033/java-project-40;dev_java_068/java-project-9</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_078">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_068/java-project-9;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_093">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_028/java-project-17</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_073">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_053">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_033/java-project-40</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_083">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_033/java-project-40</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_103">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_073/java-project-60;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_058">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_043" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_099">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_034/go-project-62;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_089">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_034/go-project-62;dev_go_049/go-project-31;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_079">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-25;dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_074">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_064">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_049">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_059/go-project-21;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_044" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_114">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_059">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_054">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_044" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_go_044" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_python_045" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_python_045" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_python_045" target="dev_java_093">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_python_045" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_python_045" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_095">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_050">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_080">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_070">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_065">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_045" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_045" target="dev_python_085">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_045" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_javascript_046" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_046" target="dev_javascript_051">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_046" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_046" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_081/javascript-project-1</data>
+</edge>
+<edge source="dev_javascript_046" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_081/javascript-project-1</data>
+</edge>
+<edge source="dev_rust_047" target="dev_rust_092">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_027/rust-project-14;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_047" target="dev_rust_107">
+  <data key="d4">3</data>
+  <data key="d5">dev_rust_027/rust-project-14;dev_rust_067/rust-project-69;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_047" target="dev_rust_077">
+  <data key="d4">3</data>
+  <data key="d5">dev_rust_067/rust-project-69;dev_rust_092/rust-project-51;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_047" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_rust_047" target="dev_rust_067">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_067/rust-project-69;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_047" target="dev_rust_062">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_047" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_047" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_048" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_java_048" target="dev_java_073">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-50;dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_java_048" target="dev_go_049">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_java_048" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_java_048" target="dev_go_064">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_java_048" target="dev_java_113">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_063/java-project-15;dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_java_048" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_048" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_063/java-project-15</data>
+</edge>
+<edge source="dev_java_048" target="dev_java_093">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_048" target="dev_java_053">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_048" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_048" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_094">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_064">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_049/go-project-31;dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_074">
+  <data key="d4">7</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_049/go-project-31;dev_go_049/go-project-50;dev_go_059/go-project-21;dev_go_079/go-project-29;dev_go_089/go-project-67;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_079">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_049/go-project-31;dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_089">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_049" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_114">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_079/go-project-29;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_084">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_049" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_099">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_059">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_099/go-project-23</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_054">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_049" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_109">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_079/go-project-29;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_119">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_089/go-project-67;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_049" target="dev_go_069">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_089/go-project-67;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_050" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_100">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_050" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_070">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_095">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_060">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_045/python-project-53</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_065">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_050" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_116">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_031/javascript-project-54;dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_061">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_071">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_071/javascript-project-11;dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_101">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_051" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_rust_052" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_rust_052" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_057">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_095/python-project-28;dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_052" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_032/rust-project-42</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_062">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_077">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_087">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_052" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_108">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-34;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_068">
+  <data key="d4">4</data>
+  <data key="d5">dev_java_013/java-project-34;dev_java_028/java-project-17;dev_java_033/java-project-40;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_098">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-61;dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_078">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_093">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_073">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_083">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_033/java-project-40</data>
+</edge>
+<edge source="dev_java_053" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_053" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_053" target="dev_java_058">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_004/go-project-0</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_099">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_004/go-project-0</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_074">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_059/go-project-21;dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_114">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_079/go-project-6</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_089">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_059/go-project-21;dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_059">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_054" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_python_055" target="dev_python_060">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_055" target="dev_python_085">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_055" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_055" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_javascript_056" target="dev_javascript_091">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_016/javascript-project-63</data>
+</edge>
+<edge source="dev_javascript_056" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_056" target="dev_javascript_071">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_056" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_rust_057" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_rust_057" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_rust_057" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_rust_057" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_002/rust-project-47</data>
+</edge>
+<edge source="dev_rust_057" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_002/rust-project-47</data>
+</edge>
+<edge source="dev_rust_057" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_057" target="dev_rust_077">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_057" target="dev_rust_087">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_057" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_088">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_058" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_103">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_058/java-project-56;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_078">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_058/java-project-56;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_063">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_083">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_083/java-project-36</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_108">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_068">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_058" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_go_059" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_059" target="dev_go_099">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_059" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_085">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_110">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_105">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_020/python-project-55;dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_060" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_065">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-3;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_060" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_060" target="dev_python_070">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_060" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_012/rust-project-2</data>
+</edge>
+<edge source="dev_javascript_061" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_061" target="dev_javascript_071">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_061" target="dev_javascript_101">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_rust_062" target="dev_rust_067">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_032/rust-project-42</data>
+</edge>
+<edge source="dev_rust_062" target="dev_rust_077">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_062" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_052/rust-project-19</data>
+</edge>
+<edge source="dev_rust_062" target="dev_rust_092">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_java_063" target="dev_java_078">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_063" target="dev_java_093">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_068/java-project-8;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_063" target="dev_java_113">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_068/java-project-8;dev_java_103/java-project-44;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_063" target="dev_java_118">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_068/java-project-8;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_063" target="dev_java_103">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_073/java-project-60;dev_java_103/java-project-44;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_063" target="dev_java_088">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_073/java-project-60;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_063" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_063" target="dev_java_098">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_go_064" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_064" target="dev_go_074">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_049/go-project-31;dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_064" target="dev_go_079">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_049/go-project-31;dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_064" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_064" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_064" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_064" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_064" target="dev_java_073">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_python_065" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_065" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_065" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-3;dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_065" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_065" target="dev_python_080">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_065" target="dev_python_070">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_065" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_065" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_065" target="dev_python_085">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_065" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_065" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_rust_067" target="dev_rust_082">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_002/rust-project-47</data>
+</edge>
+<edge source="dev_rust_067" target="dev_rust_077">
+  <data key="d4">3</data>
+  <data key="d5">dev_rust_032/rust-project-42;dev_rust_067/rust-project-69;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_067" target="dev_rust_107">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_067/rust-project-69;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_067" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_rust_067" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_067" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_068" target="dev_java_108">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_013/java-project-34;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_068" target="dev_java_078">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_068/java-project-9;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_068" target="dev_java_093">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_028/java-project-17</data>
+</edge>
+<edge source="dev_java_068" target="dev_java_073">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_068" target="dev_java_083">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_033/java-project-40</data>
+</edge>
+<edge source="dev_go_069" target="dev_go_099">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_014/go-project-7;dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_069" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_069" target="dev_go_119">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_089/go-project-67;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_069" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_069" target="dev_go_074">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_089/go-project-67;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_069" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_069" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_python_070" target="dev_python_075">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_070" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_070" target="dev_python_100">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_070" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_070" target="dev_python_095">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_070" target="dev_python_080">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-39;dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_070" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-68</data>
+</edge>
+<edge source="dev_python_070" target="dev_python_090">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_javascript_071" target="dev_javascript_091">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_036/javascript-project-13</data>
+</edge>
+<edge source="dev_javascript_071" target="dev_javascript_081">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_041/javascript-project-64;dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_071" target="dev_javascript_076">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_071" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_071" target="dev_javascript_101">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_javascript_071" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_071" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_java_073" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_java_073" target="dev_go_074">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_java_073" target="dev_java_078">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_098/java-project-5;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_073" target="dev_java_093">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_028/java-project-17</data>
+</edge>
+<edge source="dev_java_073" target="dev_java_108">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-49;dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_java_073" target="dev_java_088">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_043/java-project-49;dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_java_073" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_073" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-37</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_094">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_039/go-project-20;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_099">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_059/go-project-21;dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_104">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_054/go-project-57</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_114">
+  <data key="d4">4</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_049/go-project-31;dev_go_054/go-project-57;dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_079">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_039/go-project-20;dev_go_049/go-project-31;dev_go_049/go-project-50</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_089">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_059/go-project-21;dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_074" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_084">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_074/go-project-4;dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_109">
+  <data key="d4">3</data>
+  <data key="d5">dev_go_074/go-project-4;dev_go_079/go-project-29;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_074" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_go_074" target="dev_go_119">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_089/go-project-67;dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_python_075" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_075" target="dev_python_100">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_075" target="dev_go_079">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_075" target="dev_python_095">
+  <data key="d4">3</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_040/python-project-18;dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_075" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_040/python-project-18</data>
+</edge>
+<edge source="dev_python_075" target="dev_python_115">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_070/python-project-3;dev_python_115/python-project-22</data>
+</edge>
+<edge source="dev_python_075" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_075" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_075" target="dev_python_080">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_075" target="dev_python_090">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_115/python-project-22</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_javascript_096">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_javascript_091">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_javascript_081">
+  <data key="d4">2</data>
+  <data key="d5">dev_javascript_026/javascript-project-48;dev_javascript_041/javascript-project-64</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_031/javascript-project-54</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_javascript_076" target="dev_javascript_101">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_rust_077" target="dev_rust_107">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_067/rust-project-69;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_077" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_rust_077" target="dev_rust_117">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_092/rust-project-41;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_077" target="dev_rust_087">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_077" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_077" target="dev_rust_092">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-51</data>
+</edge>
+<edge source="dev_rust_077" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_078" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_018/java-project-58</data>
+</edge>
+<edge source="dev_java_078" target="dev_java_093">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_028/java-project-17;dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_078" target="dev_java_103">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_058/java-project-56;dev_java_098/java-project-5</data>
+</edge>
+<edge source="dev_java_078" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_078" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_078" target="dev_java_108">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_108/java-project-16</data>
+</edge>
+<edge source="dev_go_079" target="dev_go_094">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_039/go-project-20</data>
+</edge>
+<edge source="dev_go_079" target="dev_go_089">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_079" target="dev_java_113">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-31;dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_go_079" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_079" target="dev_go_084">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_079" target="dev_java_088">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_go_079" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-12</data>
+</edge>
+<edge source="dev_go_079" target="dev_javascript_081">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_go_079" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_go_079" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_python_080" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-39</data>
+</edge>
+<edge source="dev_python_080" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-65</data>
+</edge>
+<edge source="dev_python_080" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-65</data>
+</edge>
+<edge source="dev_python_080" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_080" target="dev_python_090">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_javascript_081" target="dev_javascript_096">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_081" target="dev_javascript_091">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_081" target="dev_javascript_106">
+  <data key="d4">3</data>
+  <data key="d5">dev_javascript_026/javascript-project-48;dev_javascript_076/javascript-project-43;dev_javascript_081/javascript-project-1</data>
+</edge>
+<edge source="dev_javascript_081" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_javascript_081" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_javascript_081" target="dev_python_095">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_005/python-project-66</data>
+</edge>
+<edge source="dev_go_084" target="dev_go_089">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_049/go-project-31;dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_084" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_084" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_084" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_084" target="dev_go_119">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_go_084" target="dev_go_099">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_python_085" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_085" target="dev_python_105">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_085" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_python_085" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_rust_087" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_rust_087" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_java_088" target="dev_java_103">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_073/java-project-60;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_088" target="dev_java_113">
+  <data key="d4">3</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_103/java-project-37;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_088" target="dev_java_108">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_043/java-project-49</data>
+</edge>
+<edge source="dev_java_088" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_088" target="dev_java_093">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_go_089" target="dev_go_099">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_034/go-project-62;dev_go_059/go-project-21</data>
+</edge>
+<edge source="dev_go_089" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_089" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_go_089" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_074/go-project-4</data>
+</edge>
+<edge source="dev_go_089" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_go_089" target="dev_rust_102">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_python_090" target="dev_python_100">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_105/python-project-33</data>
+</edge>
+<edge source="dev_python_090" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_115/python-project-22</data>
+</edge>
+<edge source="dev_javascript_091" target="dev_javascript_096">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_javascript_091" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_092" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_027/rust-project-14</data>
+</edge>
+<edge source="dev_java_093" target="dev_java_113">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_068/java-project-8;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_093" target="dev_java_118">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_068/java-project-8</data>
+</edge>
+<edge source="dev_java_093" target="dev_rust_097">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_078/java-project-26</data>
+</edge>
+<edge source="dev_java_093" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_093" target="dev_java_108">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_118/java-project-32</data>
+</edge>
+<edge source="dev_go_094" target="dev_go_099">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_004/go-project-0</data>
+</edge>
+<edge source="dev_go_094" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_004/go-project-0</data>
+</edge>
+<edge source="dev_go_094" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_004/go-project-0</data>
+</edge>
+<edge source="dev_go_094" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_094" target="dev_go_119">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_094" target="dev_rust_107">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_067/rust-project-69</data>
+</edge>
+<edge source="dev_python_095" target="dev_python_100">
+  <data key="d4">3</data>
+  <data key="d5">dev_python_005/python-project-66;dev_python_040/python-project-18;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_python_095" target="dev_python_105">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_javascript_096" target="dev_javascript_106">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_026/javascript-project-48</data>
+</edge>
+<edge source="dev_rust_097" target="dev_rust_117">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_092/rust-project-41</data>
+</edge>
+<edge source="dev_java_098" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_098" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_098" target="dev_java_103">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_go_099" target="dev_go_104">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_004/go-project-0</data>
+</edge>
+<edge source="dev_go_099" target="dev_go_114">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_014/go-project-7</data>
+</edge>
+<edge source="dev_go_099" target="dev_go_119">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_089/go-project-67</data>
+</edge>
+<edge source="dev_python_100" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_python_100" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_python_100" target="dev_python_105">
+  <data key="d4">2</data>
+  <data key="d5">dev_python_040/python-project-18;dev_python_095/python-project-28</data>
+</edge>
+<edge source="dev_javascript_101" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_041/javascript-project-24</data>
+</edge>
+<edge source="dev_javascript_101" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_071/javascript-project-11</data>
+</edge>
+<edge source="dev_rust_102" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-3</data>
+</edge>
+<edge source="dev_rust_102" target="dev_rust_112">
+  <data key="d4">1</data>
+  <data key="d5">dev_rust_037/rust-project-46</data>
+</edge>
+<edge source="dev_rust_102" target="dev_rust_117">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_rust_102" target="dev_rust_107">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_java_103" target="dev_java_113">
+  <data key="d4">4</data>
+  <data key="d5">dev_java_043/java-project-12;dev_java_063/java-project-15;dev_java_103/java-project-44;dev_java_118/java-project-10</data>
+</edge>
+<edge source="dev_java_103" target="dev_java_118">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_063/java-project-15;dev_java_073/java-project-60</data>
+</edge>
+<edge source="dev_java_103" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_go_104" target="dev_go_114">
+  <data key="d4">2</data>
+  <data key="d5">dev_go_004/go-project-0;dev_go_054/go-project-57</data>
+</edge>
+<edge source="dev_go_104" target="dev_go_109">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_109/go-project-30</data>
+</edge>
+<edge source="dev_python_105" target="dev_python_110">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_020/python-project-55</data>
+</edge>
+<edge source="dev_python_105" target="dev_python_115">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_070/python-project-65</data>
+</edge>
+<edge source="dev_javascript_106" target="dev_javascript_111">
+  <data key="d4">1</data>
+  <data key="d5">dev_javascript_076/javascript-project-43</data>
+</edge>
+<edge source="dev_rust_107" target="dev_javascript_116">
+  <data key="d4">1</data>
+  <data key="d5">dev_python_100/python-project-38</data>
+</edge>
+<edge source="dev_rust_107" target="dev_rust_117">
+  <data key="d4">2</data>
+  <data key="d5">dev_rust_037/rust-project-52;dev_rust_107/rust-project-59</data>
+</edge>
+<edge source="dev_go_109" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_079/go-project-29</data>
+</edge>
+<edge source="dev_go_109" target="dev_go_119">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_099/go-project-27</data>
+</edge>
+<edge source="dev_go_109" target="dev_java_113">
+  <data key="d4">1</data>
+  <data key="d5">dev_java_103/java-project-44</data>
+</edge>
+<edge source="dev_java_113" target="dev_go_114">
+  <data key="d4">1</data>
+  <data key="d5">dev_go_049/go-project-31</data>
+</edge>
+<edge source="dev_java_113" target="dev_java_118">
+  <data key="d4">2</data>
+  <data key="d5">dev_java_063/java-project-15;dev_java_068/java-project-8</data>
+</edge>
+</graph></graphml>
